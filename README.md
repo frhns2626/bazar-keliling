@@ -308,19 +308,6 @@ CREATE TABLE activity_logs (
 );
 ```
 
-#### **scheduled_reports** (Advanced Feature)
-```sql
-CREATE TABLE scheduled_reports (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(255) NOT NULL,
-    report_type ENUM('daily_summary', 'weekly_summary', 'monthly_summary', 'location_performance', 'commodity_analysis', 'schedule_overview') NOT NULL,
-    schedule_type ENUM('daily', 'weekly', 'monthly', 'custom') NOT NULL,
-    email_recipients TEXT NOT NULL,
-    is_active TINYINT(1) DEFAULT 1,
-    last_run DATETIME DEFAULT NULL,
-    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
-);
-```
 
 ## 📱 Screenshots
 

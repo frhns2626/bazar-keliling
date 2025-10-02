@@ -1,0 +1,68 @@
+# Dependencies
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Database
+*.sql.backup
+*.sql.bak
+
+# Logs
+/logs/*.log
+*.log
+
+# Cache
+/cache/
+/tmp/
+/temp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*.old
+*_old.*
+*_backup.*
+
+# Test files
+test_*.php
+debug_*.php
+*_test.php
+*_debug.php
+
+# Temporary files
+*.tmp
+*.temp
+
+# Upload directories (if any)
+/uploads/
+/files/
+
+# Config files with sensitive data (keep template versions)
+config/database.php
+config/secrets.php
+
+# Generated files
+/reports/generated/
+/exports/
+
+# Development tools
+phpunit.xml
+.phpunit.result.cache

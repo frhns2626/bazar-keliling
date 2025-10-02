@@ -4,7 +4,7 @@
  * Script untuk menjalankan update database schema
  */
 
-require_once '../koneksi.php';
+require_once '../config/koneksi.php';
 
 echo "<h1>🔧 Database Update Runner</h1>";
 echo "<p>Menjalankan update database schema untuk profil user...</p>";

@@ -1,7 +1,7 @@
 <?php
 session_start();
 if (!isset($_SESSION['login'])) header("location:index.php");
-include 'koneksi.php';
+include '../config/koneksi.php';
 
 // Proses form jika ada data yang dikirim
 if ($_POST) {

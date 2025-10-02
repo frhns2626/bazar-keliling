@@ -9,7 +9,7 @@ require_once '../includes/pagination.php';
 require_once '../includes/search.php';
 require_once '../includes/error_handler.php';
 
-include 'koneksi.php';
+include '../config/koneksi.php';
 
 // Initialize helpers
 $dbHelper = new DatabaseHelper($koneksi);
