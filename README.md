@@ -25,11 +25,11 @@
 
 ## 🎯 Tentang Sistem
 
-Sistem Manajemen Bazar Keliling adalah aplikasi web yang dirancang khusus untuk **Dinas Ketahanan Pangan Semarang** dalam mengelola kegiatan bazar keliling. Sistem ini memungkinkan pengelolaan yang efisien untuk lokasi bazar, komoditas yang dijual, jadwal pelaksanaan, dan pembuatan laporan komprehensif.
+Sistem Manajemen Bazar Keliling adalah aplikasi web yang dirancang dan mengelola kegiatan bazar keliling. Sistem ini memungkinkan pengelolaan yang efisien untuk lokasi bazar, komoditas yang dijual, jadwal pelaksanaan, dan pembuatan laporan komprehensif.
 
 ### 🎪 Latar Belakang
 
-Bazar keliling merupakan program pemerintah untuk:
+Bazar keliling merupakan program untuk:
 - Menyediakan akses pangan yang mudah dan terjangkau
 - Memberdayakan pedagang lokal
 - Meningkatkan distribusi komoditas pangan
@@ -156,7 +156,7 @@ Bazar keliling merupakan program pemerintah untuk:
 
 4. **Import Database Schema**
    ```bash
-   mysql -u root -p db-bazarkeliling < data_dummy.sql
+   mysql -u root -p db-bazarkeliling < db-bazarkeliling.sql
    ```
 
 5. **Konfigurasi Database**
@@ -177,7 +177,11 @@ Bazar keliling merupakan program pemerintah untuk:
 
 7. **Jalankan Aplikasi**
    - Akses melalui browser: `http://localhost/bazar-keliling`
-   - Login default: `admin` / `admin123`
+   - **Login dengan kredensial default:**
+     - Username: `admin`
+     - Password: `admin123`
+   
+   > ⚠️ **Keamanan**: Segera ubah password default setelah login pertama!
 
 ## ⚙️ Konfigurasi
 
@@ -208,8 +212,12 @@ File: `includes/auth_headers.php`
 
 ### **1. Login ke Sistem**
 - Buka browser dan akses aplikasi
-- Masukkan username dan password
+- Gunakan kredensial login default:
+  - **Username**: `admin`
+  - **Password**: `admin123`
 - Klik "Masuk" untuk login
+
+> ⚠️ **Penting**: Segera ubah password default setelah login pertama untuk keamanan sistem.
 
 ### **2. Dashboard**
 - Lihat statistik total lokasi, komoditas, dan jadwal
@@ -438,68 +446,21 @@ Laporkan bug melalui [GitHub Issues](https://github.com/username/bazar-keliling/
 
 ## 📄 Lisensi
 
-Proyek ini dilisensikan di bawah [MIT License](LICENSE) - lihat file LICENSE untuk detail lengkap.
-
-```
-MIT License
-
-Copyright (c) 2024 Dinas Ketahanan Pangan Semarang
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
 ---
 
-## 📞 Kontak & Support
 
-### **Tim Pengembang**
-- **Lead Developer**: [Nama Developer]
-- **Email**: admin@bazarkeliling.com
-- **Website**: [https://bazarkeliling.semarang.go.id](https://bazarkeliling.semarang.go.id)
 
-### **Dinas Ketahanan Pangan Semarang**
-- **Alamat**: Jl. Pemuda No. 148, Semarang
-- **Telepon**: (024) 3549118
-- **Email**: dkp@semarangkota.go.id
+
 
 ### **Support**
 - **Documentation**: [Wiki](https://github.com/username/bazar-keliling/wiki)
 - **Issues**: [GitHub Issues](https://github.com/username/bazar-keliling/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/username/bazar-keliling/discussions)
 
----
 
-## 🙏 Acknowledgments
-
-Terima kasih kepada:
-- **Dinas Ketahanan Pangan Semarang** - untuk kepercayaan dan dukungan
-- **Tim Developer** - untuk dedikasi dalam pengembangan
-- **Community Contributors** - untuk feedback dan kontribusi
-- **Open Source Libraries** - Bootstrap, mPDF, PhpSpreadsheet, dan lainnya
-
----
 
 <div align="center">
 
 **⭐ Jika proyek ini membantu Anda, berikan star di GitHub! ⭐**
 
-Made with ❤️ for Dinas Ketahanan Pangan Semarang
-
 </div>
-1
