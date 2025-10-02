@@ -446,11 +446,6 @@ Laporkan bug melalui [GitHub Issues](https://github.com/username/bazar-keliling/
 
 ## 📄 Lisensi
 
----
-
-
-
-
 
 ### **Support**
 - **Documentation**: [Wiki](https://github.com/username/bazar-keliling/wiki)
