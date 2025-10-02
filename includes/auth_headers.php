@@ -23,6 +23,19 @@ function checkAuthAndRedirect() {
     // Set auth headers
     setAuthHeaders();
     
+    // Check session timeout (10 minutes)
+    $timeout_duration = 600; // 10 minutes in seconds
+    if (isset($_SESSION['last_activity']) && (time() - $_SESSION['last_activity']) > $timeout_duration) {
+        // Session expired
+        session_unset();
+        session_destroy();
+        header("Location: index.php?expired=1");
+        exit;
+    }
+    
+    // Update last activity time
+    $_SESSION['last_activity'] = time();
+    
     // Check if user is logged in
     if (!isset($_SESSION['login']) || $_SESSION['login'] !== true) {
         header("Location: index.php");

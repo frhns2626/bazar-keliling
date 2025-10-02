@@ -84,6 +84,20 @@ if (isset($_POST['login'])) {
             </div>
           <?php endif; ?>
           
+          <?php if(isset($_GET['expired'])): ?>
+            <div class="alert alert-warning alert-modern">
+              <i class="fas fa-clock me-2"></i>
+              Session Anda telah berakhir. Silakan login kembali.
+            </div>
+          <?php endif; ?>
+          
+          <?php if(isset($_GET['cleared'])): ?>
+            <div class="alert alert-info alert-modern">
+              <i class="fas fa-check-circle me-2"></i>
+              Session telah dibersihkan. Silakan login kembali.
+            </div>
+          <?php endif; ?>
+          
           <form method="post" class="login-form">
             <div class="form-group-modern">
               <label class="form-label-modern">

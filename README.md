@@ -71,10 +71,12 @@ Bazar keliling merupakan program untuk:
 ### 🔐 **Keamanan & Autentikasi**
 - ✅ Sistem login yang aman
 - ✅ Password hashing (bcrypt)
-- ✅ Session management
+- ✅ **Session timeout 10 menit** (enhanced security)
+- ✅ **Automatic session cleanup** (expired sessions)
 - ✅ SQL injection protection
 - ✅ XSS protection
 - ✅ Browser navigation protection
+- ✅ **Session activity tracking**
 
 ### 🎨 **User Experience**
 - ✅ Responsive design (mobile-friendly)
@@ -206,7 +208,7 @@ File: `includes/auth_headers.php`
 - **Timezone**: Asia/Jakarta
 - **Language**: Indonesian (id)
 - **Pagination**: 10 items per page
-- **Session timeout**: 24 hours
+- **Session timeout**: 10 minutes (enhanced security)
 
 ## 📖 Penggunaan
 
@@ -246,6 +248,12 @@ File: `includes/auth_headers.php`
 - **Export Excel**: Klik tombol "Export Excel" - Mengikuti filter yang dipilih
 - **Pencarian**: Gunakan search box untuk mencari lokasi atau alamat
 - **Nama File Otomatis**: File export otomatis diberi nama sesuai filter
+
+### **7. Keamanan & Session**
+- **Session Timeout**: Session otomatis berakhir setelah 10 menit tidak ada aktivitas
+- **Auto Logout**: Sistem otomatis logout jika session expired
+- **Clear Session**: Akses `clear_session.php` untuk membersihkan session manual
+- **Activity Tracking**: Sistem memantau aktivitas user untuk keamanan
 
 ## 🗄️ Struktur Database
 
@@ -363,7 +371,14 @@ Laporkan bug melalui [GitHub Issues](https://github.com/username/bazar-keliling/
 
 ## 📝 Changelog
 
-### **v2.1.0 (Oktober 2024) - Latest**
+### **v2.1.1 (Oktober 2024) - Latest**
+#### 🔐 **Security Enhancements**
+- ✅ **Session Timeout 10 Menit**: Enhanced security dengan session timeout yang lebih ketat
+- ✅ **Automatic Session Cleanup**: Session expired otomatis dibersihkan
+- ✅ **Session Activity Tracking**: Monitoring aktivitas user untuk keamanan
+- ✅ **Clear Session Tool**: Script untuk membersihkan session manual
+
+### **v2.1.0 (Oktober 2024)**
 #### 🆕 **New Features**
 - ✅ **Relasi Komoditas-Lokasi**: Foreign key integration antara komoditas dan lokasi
 - ✅ **Smart Dropdown**: Dropdown lokasi hanya menampilkan lokasi yang belum terpakai
@@ -378,6 +393,8 @@ Laporkan bug melalui [GitHub Issues](https://github.com/username/bazar-keliling/
 
 #### 🗑️ **Removed**
 - ❌ **Status Lokasi Page**: Dihapus untuk streamline interface
+- ❌ **Scheduled Reports**: Dihapus untuk fokus pada fitur core
+- ❌ **Dummy Data Files**: Dihapus untuk production readiness
 
 ### **v2.0.0 (September 2024)**
 #### 🆕 **Major Release**
