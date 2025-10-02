@@ -1,0 +1,93 @@
+/* Dropdown Z-Index Fix - Global */
+/* Memastikan dropdown selalu muncul di depan semua elemen */
+
+/* Global dropdown fix */
+.dropdown-menu {
+    z-index: 9999 !important;
+    position: absolute !important;
+}
+
+/* Navbar dropdown fix */
+.navbar .dropdown-menu {
+    z-index: 9999 !important;
+    position: absolute !important;
+    top: 100% !important;
+}
+
+/* Bootstrap dropdown override */
+.dropdown-menu.show {
+    z-index: 9999 !important;
+    display: block !important;
+}
+
+/* Navbar enhanced dropdown */
+.navbar-enhanced .dropdown-menu {
+    z-index: 9999 !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: auto !important;
+    right: 0 !important;
+}
+
+/* Profil page dropdown */
+.navbar .dropdown-menu {
+    z-index: 9999 !important;
+    position: absolute !important;
+}
+
+/* Force dropdown to be on top */
+.dropdown-menu,
+.dropdown-menu.show,
+.dropdown-menu-end,
+.dropdown-menu-start {
+    z-index: 9999 !important;
+    position: absolute !important;
+}
+
+/* Ensure navbar has proper z-index */
+.navbar,
+.navbar-enhanced,
+.navbar-modern {
+    position: relative;
+    z-index: 1000;
+}
+
+/* Fix for any container that might interfere */
+.container-fluid,
+.container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Card and content z-index */
+.card,
+.card-enhanced,
+.content-wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+/* Ensure dropdown items are clickable */
+.dropdown-item {
+    position: relative;
+    z-index: 10000;
+}
+
+/* Fix for any overlay or modal */
+.modal,
+.modal-backdrop {
+    z-index: 1050;
+}
+
+/* Ensure dropdown is above modals if needed */
+.dropdown-menu {
+    z-index: 9999 !important;
+}
+
+/* Responsive fix */
+@media (max-width: 768px) {
+    .dropdown-menu {
+        z-index: 9999 !important;
+        position: absolute !important;
+    }
+}

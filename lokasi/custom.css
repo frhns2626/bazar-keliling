@@ -1,0 +1,245 @@
+/* Custom CSS untuk halaman Lokasi */
+
+.table-enhanced {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.table-enhanced thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.table-enhanced thead th {
+    border: none;
+    padding: 20px 15px;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table-enhanced tbody tr {
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.table-enhanced tbody tr:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    background: linear-gradient(135deg, #f8f9ff 0%, #e8f2ff 100%);
+}
+
+/* Force left alignment for first column - Multiple selectors for maximum specificity */
+.table-enhanced tbody tr td:first-child,
+.table-enhanced tbody td:first-child,
+table.table-enhanced tbody td:first-child,
+.table.table-enhanced tbody tr td:first-child,
+.table.table-enhanced tbody td:first-child,
+div.table-responsive table.table-enhanced tbody td:first-child {
+    text-align: left !important;
+    font-weight: bold !important;
+    color: #007bff !important;
+    font-size: 1.1rem !important;
+    padding-left: 20px !important;
+    padding-right: 15px !important;
+}
+
+/* Override any Bootstrap table center alignment */
+.table td:first-child {
+    text-align: left !important;
+}
+
+/* Force alignment for all table first columns */
+tbody td:first-child {
+    text-align: left !important;
+}
+
+.location-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    border-left: 4px solid #667eea;
+}
+
+.location-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+
+
+.btn-action-group {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+
+.btn-action-edit {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-action-edit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(17, 153, 142, 0.4);
+    color: white;
+}
+
+.btn-action-delete {
+    background: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-action-delete:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 65, 108, 0.4);
+    color: white;
+}
+
+.empty-state-enhanced {
+    text-align: center;
+    padding: 60px 20px;
+    color: #6c757d;
+}
+
+.empty-state-enhanced i {
+    font-size: 4rem;
+    color: #dee2e6;
+    margin-bottom: 20px;
+}
+
+/* Animations */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.slide-in-left {
+    animation: slideInLeft 0.6s ease-out;
+}
+
+.slide-in-right {
+    animation: slideInRight 0.6s ease-out;
+}
+
+.slide-in-up {
+    animation: slideInUp 0.6s ease-out;
+}
+
+.fade-in {
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* Stagger animation for table rows */
+.table-enhanced tbody tr {
+    animation: fadeIn 0.5s ease-out;
+    animation-fill-mode: both;
+}
+
+.table-enhanced tbody tr:nth-child(1) { animation-delay: 0.1s; }
+.table-enhanced tbody tr:nth-child(2) { animation-delay: 0.2s; }
+.table-enhanced tbody tr:nth-child(3) { animation-delay: 0.3s; }
+.table-enhanced tbody tr:nth-child(4) { animation-delay: 0.4s; }
+.table-enhanced tbody tr:nth-child(5) { animation-delay: 0.5s; }
+
+/* Ripple effect for buttons */
+.btn-action-edit, .btn-action-delete {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(0);
+    animation: ripple-animation 0.6s linear;
+    pointer-events: none;
+}
+
+@keyframes ripple-animation {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .table-responsive {
+        border-radius: 15px;
+    }
+    
+    .btn-action-group {
+        flex-direction: column;
+    }
+    
+    .btn-action-edit,
+    .btn-action-delete {
+        width: 100%;
+        justify-content: center;
+    }
+}
